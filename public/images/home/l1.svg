@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="75.4" height="84.827" viewBox="0 0 75.4 84.827">
+  <g id="Group_2987" data-name="Group 2987" transform="translate(-1696.301 -3503.211)">
+    <g id="icons8-floor-reading-lamp" transform="translate(1696.301 3503.211)">
+      <path id="Path_3658" data-name="Path 3658" d="M29.952,94.321H3.022a2.02,2.02,0,1,1,0-4.039h25.7L54.228,40.53l-15.915-9.8a2.021,2.021,0,1,1,2.121-3.44l17.5,10.772a2.024,2.024,0,0,1,.741,2.639L33.257,90.281H50.149a2.02,2.02,0,1,1,0,4.039Z" transform="translate(16.501 -9.494)" fill="#fff"/>
+      <path id="Path_3659" data-name="Path 3659" d="M29.379,2.784A2.023,2.023,0,0,1,31.386,1H71.78a2.023,2.023,0,0,1,2.006,1.784L77.152,31.06a2.016,2.016,0,0,1-2.006,2.255H28.02a2.026,2.026,0,0,1-2.006-2.262ZM72.87,29.276,69.982,5.039H33.176L30.288,29.276Z" transform="translate(-18.594 -1)" fill="#fff"/>
+      <path id="Path_3660" data-name="Path 3660" d="M107.059,125.039H103.02a2.017,2.017,0,0,1-2.02-2.02h0a2.017,2.017,0,0,1,2.02-2.02h4.039a2.017,2.017,0,0,1,2.02,2.02h0A2.017,2.017,0,0,1,107.059,125.039Z" transform="translate(-101 -40.213)" fill="#fff"/>
+    </g>
+    <line id="Line_312" data-name="Line 312" x1="8.515" y2="12.386" transform="translate(1711.938 3539.045)" fill="none" stroke="#fff" stroke-width="3"/>
+    <line id="Line_313" data-name="Line 313" x2="9" y2="12" transform="translate(1730 3539.625)" fill="none" stroke="#fff" stroke-width="3"/>
+    <line id="Line_314" data-name="Line 314" y2="11" transform="translate(1725 3539.625)" fill="none" stroke="#fff" stroke-width="3"/>
+  </g>
+</svg>
